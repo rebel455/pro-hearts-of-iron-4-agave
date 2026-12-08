@@ -188,4 +188,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*Hearts of Iron IV · Updated 2026-12-07 · Shared under the MIT License*
+*Hearts of Iron IV · Updated 2026-12-08 · Shared under the MIT License*
